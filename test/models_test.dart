@@ -146,6 +146,25 @@ void main() {
       expect(uni.getAvailableCoursesForStudent('nope'), isEmpty);
     });
 
+    test('викладачі й курси', () {
+      uni.addProfessor(Professor(
+        id: 'p1',
+        firstName: 'І',
+        lastName: 'Ш',
+        birthDate: DateTime(1980, 1, 1),
+        department: 'ПІ',
+        salary: 1,
+      ));
+      expect(uni.professors.length, 1);
+      expect(uni.findCourseById('c1')?.name, 'C1');
+      expect(uni.findCourseById('zzz'), isNull);
+    });
+
+    test('доступні курси для студента', () {
+      final names = uni.getAvailableCoursesForStudent('s1').map((c) => c.id);
+      expect(names, ['c1']);
+    });
+
     test('статистика', () {
       final st = uni.generateStatistics();
       expect(st['students'], 2);
@@ -166,6 +185,23 @@ void main() {
       );
       expect(p.role, 'Professor');
       expect(p.withRaise(10).salary, closeTo(1100, 1e-9));
+    });
+
+    test('fullName, age і призначення курсу', () {
+      final p = Professor(
+        id: 'p1',
+        firstName: 'Ірина',
+        lastName: 'Шевчук',
+        birthDate: DateTime(1980, 1, 1),
+        department: 'ПІ',
+        salary: 1000,
+      );
+      p.assignCourse('c1');
+      p.assignCourse('c1');
+      expect(p.fullName, 'Шевчук Ірина');
+      expect(p.age, greaterThan(40));
+      expect(p.taughtCourses, ['c1']);
+      expect(p.toString(), contains('Шевчук'));
     });
   });
 }
