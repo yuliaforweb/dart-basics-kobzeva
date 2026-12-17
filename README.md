@@ -97,3 +97,7 @@ dart run coverage:format_coverage --lcov --in=coverage --out=coverage/lcov.info 
 ## Скриншоти
 
 Скриншоти виконання програм - у `docs/screenshots/` (поки не додані).
+
+## Декларація використання ШІ
+
+Під час роботи користувалася ШІ (Claude): для налагодження коду і як довідником.
