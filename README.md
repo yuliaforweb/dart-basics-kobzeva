@@ -71,7 +71,7 @@ dart test --coverage=coverage
 dart run coverage:format_coverage --lcov --in=coverage --out=coverage/lcov.info --report-on=lib
 ```
 
-41 тест, усі проходять, `dart analyze` без зауважень. Покриття рядків у `lib/` - 95,9 % (234 з 244), по файлах у `docs/coverage.txt`. Не покриті в основному гілки з помилками в `Calculator` і `Course`, які я перевіряла лише руками.
+41 тест, усі проходять, `dart analyze` без зауважень. Покриття рядків у `lib/` - 95,9 % (234 з 244), по файлах у `docs/coverage.txt`. Що лишилось непокритим - дрібниці на кшталт `toString()` і окремих гілок у `Calculator`, `Course`, `Student`.
 
 ## Швидкодія
 
