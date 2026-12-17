@@ -1,0 +1,163 @@
+[
+  {
+    "id": "s01",
+    "firstName": "Юлія",
+    "lastName": "Кобзева",
+    "birthDate": "2005-03-14T00:00:00.000",
+    "enrollmentYear": 2024,
+    "enrolledCourses": [
+      "dart1",
+      "flt1",
+      "db1"
+    ],
+    "grades": {
+      "dart1": 94.0,
+      "db1": 81.0
+    },
+    "skills": [
+      "Dart",
+      "Git",
+      "SQL"
+    ]
+  },
+  {
+    "id": "s02",
+    "firstName": "Олег",
+    "lastName": "Мельник",
+    "birthDate": "2004-11-02T00:00:00.000",
+    "enrollmentYear": 2023,
+    "enrolledCourses": [
+      "dart1",
+      "db1"
+    ],
+    "grades": {
+      "dart1": 55.0,
+      "db1": 68.0
+    },
+    "skills": [
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "id": "s03",
+    "firstName": "Марта",
+    "lastName": "Бондар",
+    "birthDate": "2005-07-21T00:00:00.000",
+    "enrollmentYear": 2024,
+    "enrolledCourses": [
+      "dart1",
+      "flt1"
+    ],
+    "grades": {
+      "dart1": 72.0
+    },
+    "skills": [
+      "Dart"
+    ]
+  },
+  {
+    "id": "s04",
+    "firstName": "Андрій",
+    "lastName": "Коваль",
+    "birthDate": "2004-01-30T00:00:00.000",
+    "enrollmentYear": 2023,
+    "enrolledCourses": [
+      "dart1",
+      "db1",
+      "net1"
+    ],
+    "grades": {
+      "dart1": 88.0,
+      "db1": 90.0,
+      "net1": 79.0
+    },
+    "skills": [
+      "Dart",
+      "Git",
+      "Linux"
+    ]
+  },
+  {
+    "id": "s05",
+    "firstName": "Софія",
+    "lastName": "Ткачук",
+    "birthDate": "2005-09-05T00:00:00.000",
+    "enrollmentYear": 2024,
+    "enrolledCourses": [
+      "dart1",
+      "flt1",
+      "net1"
+    ],
+    "grades": {
+      "dart1": 97.0,
+      "flt1": 91.0
+    },
+    "skills": [
+      "Dart",
+      "Figma"
+    ]
+  },
+  {
+    "id": "s06",
+    "firstName": "Максим",
+    "lastName": "Савчук",
+    "birthDate": "2003-12-12T00:00:00.000",
+    "enrollmentYear": 2022,
+    "enrolledCourses": [
+      "db1",
+      "net1"
+    ],
+    "grades": {
+      "db1": 49.0,
+      "net1": 62.0
+    },
+    "skills": [
+      "Linux",
+      "SQL"
+    ]
+  },
+  {
+    "id": "s07",
+    "firstName": "Діана",
+    "lastName": "Гриценко",
+    "birthDate": "2005-05-17T00:00:00.000",
+    "enrollmentYear": 2024,
+    "enrolledCourses": [
+      "dart1",
+      "db1"
+    ],
+    "grades": {
+      "dart1": 76.0,
+      "db1": 83.0
+    },
+    "skills": [
+      "Dart",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "id": "s08",
+    "firstName": "Тарас",
+    "lastName": "Левченко",
+    "birthDate": "2004-08-25T00:00:00.000",
+    "enrollmentYear": 2023,
+    "enrolledCourses": [
+      "dart1",
+      "flt1",
+      "db1",
+      "net1"
+    ],
+    "grades": {
+      "dart1": 61.0,
+      "flt1": 58.0,
+      "db1": 70.0,
+      "net1": 85.0
+    },
+    "skills": [
+      "Git",
+      "Linux"
+    ]
+  }
+]

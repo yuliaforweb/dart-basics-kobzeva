@@ -1,0 +1,40 @@
+00:00 +0: loading test\models_test.dart
+00:00 +0: test\models_test.dart: yearsBetween до дня народження ще на рік менше
+00:00 +1: test\utils_test.dart: Calculator основні операції
+00:00 +2: test\models_test.dart: yearsBetween у день народження вже на рік більше
+00:00 +3: test\utils_test.dart: Calculator ділення на нуль
+00:00 +4: test\models_test.dart: Student fullName і role
+00:00 +5: test\utils_test.dart: Calculator корінь з від'ємного
+00:00 +6: test\models_test.dart: Student gpa без оцінок дорівнює нулю
+00:00 +7: test\utils_test.dart: Calculator evaluate
+00:00 +8: test\utils_test.dart: Calculator evaluate
+00:00 +9: test\utils_test.dart: Calculator evaluate
+00:00 +10: test\models_test.dart: Student оцінка за курс без запису - помилка
+00:00 +11: test\utils_test.dart: TextAnalyzer порожній текст
+00:00 +12: test\utils_test.dart: TextAnalyzer порожній текст
+00:00 +13: test\models_test.dart: Student здані курси: оцінка від 60
+00:00 +14: test\utils_test.dart: TextAnalyzer слова, речення, найчастіші
+00:00 +15: test\models_test.dart: Student toJson / fromJson повертають те саме
+00:00 +16: test\models_test.dart: Student toJson / fromJson повертають те саме
+00:00 +17: test\utils_test.dart: DataProcessor парні числа
+00:00 +18: test\models_test.dart: Course hasPrerequisites
+00:00 +19: test\utils_test.dart: DataProcessor підрахунок слів ігнорує регістр і розділові знаки
+00:00 +20: test\utils_test.dart: DataProcessor підрахунок слів ігнорує регістр і розділові знаки
+00:00 +21: test\models_test.dart: Course зі здано dart можна
+00:00 +22: test\utils_test.dart: DataProcessor сортування за GPA
+00:00 +23: test\utils_test.dart: DataProcessor сортування за GPA
+00:00 +24: test\models_test.dart: University дубль id не додається
+00:00 +25: test\utils_test.dart: DataProcessor унікальні навички
+00:00 +26: test\models_test.dart: University пошук і видалення
+00:00 +27: test\utils_test.dart: DataProcessor спільні курси
+00:00 +28: test\models_test.dart: University студенти за курсом
+00:00 +29: test\utils_test.dart: DataProcessor групування за роком
+00:00 +30: test\utils_test.dart: DataProcessor групування за роком
+00:00 +31: test\models_test.dart: University статистика
+00:00 +32: test\utils_test.dart: DataProcessor середні за курсами
+00:00 +33: test\models_test.dart: Professor role і підвищення зарплати
+00:00 +34: test\utils_test.dart: DataProcessor generateReport
+00:00 +35: test\utils_test.dart: CsvLoader розбирає рядки
+00:00 +36: test\utils_test.dart: CsvLoader мало колонок - помилка
+00:00 +37: test\utils_test.dart: CsvLoader порожній файл
+00:00 +38: All tests passed!

@@ -1,0 +1,12 @@
+Покриття рядків тестами (dart test --coverage + coverage:format_coverage, звіт по lib/)
+
+lib/models/course.dart                7/  9   77.8%
+lib/models/person.dart                6/  6  100.0%
+lib/models/student.dart              42/ 46   91.3%
+lib/models/university.dart           39/ 52   75.0%
+lib/utils/calculator.dart            28/ 31   90.3%
+lib/utils/csv_loader.dart            25/ 25  100.0%
+lib/utils/data_processor.dart        51/ 52   98.1%
+lib/utils/text_analyzer.dart         23/ 23  100.0%
+
+разом                               221/244   90.6%
