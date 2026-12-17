@@ -1,0 +1,9 @@
+id,firstName,lastName,birthDate,year,courses,grades,skills
+s01,Юлія,Кобзева,2005-03-14,2024,dart1;flt1;db1,dart1:94;db1:81,Dart;SQL;Git
+s02,Олег,Мельник,2004-11-02,2023,dart1;db1,dart1:55;db1:68,Python;SQL
+s03,Марта,Бондар,2005-07-21,2024,dart1;flt1,dart1:72,Dart
+s04,Андрій,Коваль,2004-01-30,2023,dart1;db1;net1,dart1:88;db1:90;net1:79,Dart;Linux;Git
+s05,Софія,Ткачук,2005-09-05,2024,dart1;flt1;net1,dart1:97;flt1:91,Dart;Figma
+s06,Максим,Савчук,2003-12-12,2022,db1;net1,db1:49;net1:62,SQL;Linux
+s07,Діана,Гриценко,2005-05-17,2024,dart1;db1,dart1:76;db1:83,Dart;SQL;Python
+s08,Тарас,Левченко,2004-08-25,2023,dart1;flt1;db1;net1,dart1:61;flt1:58;db1:70;net1:85,Git;Linux
