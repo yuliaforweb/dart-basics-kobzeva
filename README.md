@@ -71,7 +71,7 @@ dart test --coverage=coverage
 dart run coverage:format_coverage --lcov --in=coverage --out=coverage/lcov.info --report-on=lib
 ```
 
-38 тестів, усі проходять, `dart analyze` без зауважень. Покриття рядків у `lib/` - 90,6 % (221 з 244), по файлах у `docs/coverage.txt`. Найслабше `university.dart` (75 %): не покриті `addProfessor`, `findCourseById` та кілька гілок статистики, які я перевіряю лише через демо-програму.
+41 тест, усі проходять, `dart analyze` без зауважень. Покриття рядків у `lib/` - 95,9 % (234 з 244), по файлах у `docs/coverage.txt`. Не покриті в основному гілки з помилками в `Calculator` і `Course`, які я перевіряла лише руками.
 
 ## Швидкодія
 
@@ -79,8 +79,8 @@ dart run coverage:format_coverage --lcov --in=coverage --out=coverage/lcov.info 
 
 | Спосіб | Час |
 |---|---|
-| послідовно | 2583 мс |
-| `Future.wait` | 512 мс |
+| послідовно | 2574 мс |
+| `Future.wait` | 517 мс |
 
 Виходить приблизно 5x, що й очікувалось: при паралельному виконанні час дорівнює найповільнішому запиту, а не сумі. Це один запуск на моєму ПК, тож цифри трохи гуляють.
 
