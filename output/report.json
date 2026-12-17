@@ -1,0 +1,81 @@
+{
+  "statistics": {
+    "students": 8,
+    "professors": 0,
+    "courses": 4,
+    "averageGpa": 75.52,
+    "enrollments": 21
+  },
+  "courses": [
+    {
+      "course": "Основи Dart",
+      "enrolled": 7,
+      "graded": 7,
+      "averageGrade": 77.57,
+      "failed": 1
+    },
+    {
+      "course": "Мережі",
+      "enrolled": 4,
+      "graded": 3,
+      "averageGrade": 75.33,
+      "failed": 0
+    },
+    {
+      "course": "Flutter",
+      "enrolled": 4,
+      "graded": 2,
+      "averageGrade": 74.5,
+      "failed": 1
+    },
+    {
+      "course": "Бази даних",
+      "enrolled": 6,
+      "graded": 6,
+      "averageGrade": 73.5,
+      "failed": 1
+    }
+  ],
+  "ranking": [
+    {
+      "id": "s05",
+      "name": "Ткачук Софія",
+      "gpa": 94.0
+    },
+    {
+      "id": "s01",
+      "name": "Кобзева Юлія",
+      "gpa": 87.5
+    },
+    {
+      "id": "s04",
+      "name": "Коваль Андрій",
+      "gpa": 85.67
+    },
+    {
+      "id": "s07",
+      "name": "Гриценко Діана",
+      "gpa": 79.5
+    },
+    {
+      "id": "s03",
+      "name": "Бондар Марта",
+      "gpa": 72.0
+    },
+    {
+      "id": "s08",
+      "name": "Левченко Тарас",
+      "gpa": 68.5
+    },
+    {
+      "id": "s02",
+      "name": "Мельник Олег",
+      "gpa": 61.5
+    },
+    {
+      "id": "s06",
+      "name": "Савчук Максим",
+      "gpa": 55.5
+    }
+  ]
+}
