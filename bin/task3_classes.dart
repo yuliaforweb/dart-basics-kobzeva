@@ -91,7 +91,7 @@ void runUniversityDemo() {
   print('\nНа курсі dart1: '
       '${uni.getStudentsByCourse('dart1').map((s) => s.fullName).join(', ')}');
 
-  print('\nДоступні для запису на flutter (потрібен здани dart1):');
+  print('\nДоступні для запису на flutter (потрібен здано dart1):');
   for (final s in uni.students) {
     final names = uni.getAvailableCoursesForStudent(s.id).map((c) => c.name);
     print('  ${s.fullName}: ${names.isEmpty ? 'нічого' : names.join(', ')}');

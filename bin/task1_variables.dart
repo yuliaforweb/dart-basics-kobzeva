@@ -75,8 +75,9 @@ void demonstrateCollections() {
   list.sort();
   print('List: $list, перший: ${list.first}, останній: ${list.last}');
 
-  final set = <String>{'dart', 'flutter', 'dart'};
-  print('Set (дублі зникли): $set');
+  final tags = ['dart', 'flutter', 'dart'];
+  final set = tags.toSet();
+  print('List $tags -> Set (дублі зникли): $set');
 
   final map = <String, int>{'Київ': 3000000, 'Львів': 720000};
   map['Одеса'] = 1000000;
@@ -86,7 +87,7 @@ void demonstrateCollections() {
 
 void demonstrateNullSafety() {
   print('\n--- Null safety ---');
-  String? nickname; // може бути null
+  String? nickname = findNickname(); // може бути null
   print('nickname = $nickname');
   print('?. -> ${nickname?.length}');
   print('?? -> ${nickname ?? 'без прізвиська'}');
@@ -101,6 +102,8 @@ void demonstrateNullSafety() {
 
   print('named required: ${describe(name: 'Тест', level: 3)}');
 }
+
+String? findNickname() => null;
 
 String describe({required String name, int level = 1}) => '$name (рівень $level)';
 

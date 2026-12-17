@@ -18,7 +18,7 @@ class TextAnalysis {
 }
 
 class TextAnalyzer {
-  static final _wordPattern = RegExp(r"[\p{L}\p{N}'’-]+", unicode: true);
+  static final _wordPattern = RegExp(r"[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*", unicode: true);
 
   static List<String> tokenize(String text) => _wordPattern
       .allMatches(text.toLowerCase())
